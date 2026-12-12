@@ -1,38 +1,37 @@
 
-# Merhaba, ben Emir Özlütıraş
+<div align="center">
 
-Bilgisayar Programcılığı 2. sınıf öğrencisiyim.
-Mobil uygulama geliştirme ve oyun tasarımıyla ilgileniyorum.
-Okul projelerinin yanı sıra kendi yazılım becerilerimi geliştirmeye çalışıyorum.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101d35,100:155e91&height=220&section=header&text=Emir%20%C3%96zl%C3%BCt%C4%B1ra%C5%9F&fontSize=42&fontColor=ffffff&desc=Computer%20Programming%20%7C%20Software%20Development&descSize=17&descAlignY=65" width="100%"/>
 
-## Projelerim
+## Merhaba, ben Emir! 👋
 
-### [BugünNereye](https://github.com/duyguozkan/bugunnereye)
+Bilgisayar Programcılığı öğrencisiyim. Yazılım geliştirme, mobil uygulamalar ve oyun tasarımıyla ilgileniyorum.
 
-Ekip olarak geliştirdiğimiz konum tabanlı şehir keşfi ve görev uygulaması.
+*Building my future, one commit at a time.*
 
-Projenin geliştirme ve test süreçlerinde görev aldım.
+</div>
+
+## 🚀 Öne çıkan proje
+
+[![BugünNereye](https://img.shields.io/badge/BugünNereye-KOMBO%20%7C%20Test%20%26%20QA-0078bd?style=for-the-badge&logo=github)](https://github.com/duyguozkan/bugunnereye)
+
+**BugünNereye** — Konum tabanlı şehir keşfi ve ekip görevleri uygulaması.
+
 KOMBO modülünde etkinlik oluşturma ve etkinlik odasına katılma işlemlerini test ettim.
 
-## Kullandığım teknolojiler
+[Proje deposunu görüntüle](https://github.com/duyguozkan/bugunnereye)
 
-- Python
-- Flutter
-- Dart
-- Git
-- GitHub
+## 💻 Teknolojiler ve ilgi alanlarım
 
-## Sertifikalarım
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Mobile Development](https://img.shields.io/badge/Mobile%20Development-155e91?style=for-the-badge)
+![Game Design](https://img.shields.io/badge/Game%20Design-334155?style=for-the-badge)
 
-BTK Akademi:
+## 🎯 Hedeflerim
 
-- Bilgi Teknolojilerine Giriş (2025)
-- Proje Yönetimi (2025)
-- Çevik Proje Yönetimi (2025)
-- Flutter ile Mobil Uygulama Geliştirme (2026)
-- Sistem Mühendisliği (2026)
+Yazılım alanında kendimi geliştirmek, kendi projelerimi hayata geçirmek ve teknoloji alanında kendi işimi kurmak.
 
-## Hedeflerim
-
-Yazılım alanında kendimi geliştirmek, kendi uygulamalarımı
-geliştirmek ve ileride kendi işimi kurmak istiyorum.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101d35,100:155e91&height=100&section=footer" width="100%"/>
