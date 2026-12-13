@@ -1,22 +1,96 @@
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:081322,50:123654,100:087e96&text=Emir%20%C3%96zl%C3%BCt%C4%B1ra%C5%9F&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Programming%20%7C%20Software%20Development&descAlignY=62&descSize=16&animation=fadeIn" alt="Emir Özlütıraş"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Bilgisayar+Programc%C4%B1l%C4%B1%C4%9F%C4%B1+%C3%96%C4%9Frencisi;Flutter+%26+Dart;Python+%26+API+Testing;Mobile+Development+%26+Game+Design" alt="İlgi alanlarım"/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-101d35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emirozlutiras)
+[![BugünNereye](https://img.shields.io/badge/Bug%C3%BCnNereye-087e96?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duyguozkan/bugunnereye)
+
+</div>
+
+## Hakkımda
+
+Bilgisayar Programcılığı 2. sınıf öğrencisiyim. Mobil uygulama geliştirme, yazılım testleri ve oyun tasarımıyla ilgileniyorum. Okul projeleri ve bireysel çalışmalarla yazılım alanında kendimi geliştiriyorum.
+
+## Eğitim
+
+**Yozgat Bozok Üniversitesi** — Bilgisayar Programcılığı (Uzaktan Öğretim)
+
+---
+
+## Projelerim
+
 ### BugünNereye
 
 Ekip olarak geliştirdiğimiz konum tabanlı şehir keşfi ve görev uygulaması.
 
-**Projede sorumluluk alanlarım:**
+**Projede yaptığım çalışmalar:**
 
-- **KOMBO:** Ekip yönetimi, davetler, katılım, duraklı görevler ve haftalık sıralama.
-- **HERO X:** İyilik görevleri, fotoğraflı kanıt gönderimi ve görev takibi.
-- **Keşif Cüzdanı:** Puan bakiyesi, işlem geçmişi ve görevlerden kazanılan puanlar.
-- **Ödüller:** Ödül kataloğu, kuponlar, rozetler ve profil çerçeveleri.
-- **Oyun tasarımı:** Frekans 09: Yankı Protokolü.
+- KOMBO modülünde etkinlik oluşturma ve etkinlik odasına katılma işlemlerinin test edilmesi.
+- Mobil görev listesi, yenileme ve hata sonrası tekrar deneme akışlarının kontrolü.
+- Python ile görev başvurusu, onay, ret ve yetki kontrollerine yönelik API testleri.
+- Mobil uygulamanın emülatör üzerinde çalıştırılması ve hata kontrolleri.
 
-**Gerçekleştirdiğim test çalışmaları:**
+[![Proje deposu](https://img.shields.io/badge/Proje%20deposu-123654?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duyguozkan/bugunnereye)
 
-- KOMBO etkinlik oluşturma ve etkinlik odasına katılma testleri.
-- Mobil görev listesi ve hata kontrolleri.
-- Projenin önceki Python/FastAPI altyapısında API testleri.
-- Emülatör üzerinde mobil uygulama testleri.
+### Sessiz Frekans
 
-Güncel uygulamanın mobil tarafı Flutter ve Dart, sunucu tarafı Go ile geliştirilmiştir.
+Hikâye odaklı bir oyun tasarımı çalışması. Oyun akışı, atmosfer, ekran tasarımları ve oynanabilir demo üzerine çalışmalar yaptım.
 
-[Proje deposu](https://github.com/duyguozkan/bugunnereye) · [Görev dağılımım](https://github.com/duyguozkan/bugunnereye/issues/5) · [Proje tanıtımı](https://github.com/duyguozkan/bugunnereye-tanitim)
+---
+
+## Teknolojiler ve geliştirme araçları
+
+**Mobil uygulama geliştirme**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+**Programlama ve API testleri**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-334155?style=for-the-badge&logo=json&logoColor=white)
+
+**Geliştirme araçları**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge)
+
+---
+
+## Sertifikalarım
+
+**BTK Akademi**
+
+| Eğitim | Tarih |
+|:---|:---:|
+| Bilgi Teknolojilerine Giriş | 11.12.2025 |
+| Proje Yönetimi | 13.12.2025 |
+| Çevik Proje Yönetimi | 14.12.2025 |
+| Flutter ile Mobil Uygulama Geliştirme | 10.05.2026 |
+| Sistem Mühendisliği | 11.12.2026 |
+
+---
+
+## GitHub istatistikleri
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=emirozlutiras&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1&icon_color=22d3ee" alt="GitHub istatistikleri"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirozlutiras&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" alt="Depolarda kullanılan diller"/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=emirozlutiras&theme=github-dark-blue&hide_border=true" alt="GitHub katkı serisi"/>
+
+</div>
+
+## Hedeflerim
+
+Yazılım alanında kendimi geliştirmek, kendi uygulamalarımı hayata geçirmek ve ileride teknoloji alanında kendi işimi kurmak istiyorum.
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:087e96,100:081322" alt=""/>
+</div>
