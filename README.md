@@ -23,16 +23,35 @@ Bilgisayar Programcılığı 2. sınıf öğrencisiyim. Mobil uygulama geliştir
 
 ### BugünNereye
 
-Ekip olarak geliştirdiğimiz konum tabanlı şehir keşfi ve görev uygulaması.
+Ekip olarak geliştirdiğimiz konum tabanlı şehir keşfi, sosyal etkileşim ve ekip görevleri uygulaması.
 
-**Projede yaptığım çalışmalar:**
+**Projede sorumluluk alanlarım:**
 
-- KOMBO modülünde etkinlik oluşturma ve etkinlik odasına katılma işlemlerinin test edilmesi.
+- **KOMBO:** Ekip kurma, aktif ekipleri listeleme, davet ve katılım istekleri, üyelik ve ekip geçmişi.
+- **KOMBO Görevleri:** Duraklı ekip görevleri, kanıt gönderme ve inceleme, haftalık sıralama ve ekip adım toplamı.
+- **HERO X:** İyilik görevlerini listeleme ve kabul etme, fotoğraflı kanıt gönderme, inceleme ve görev takibi.
+- **Keşif Cüzdanı:** Puan bakiyesi, işlem geçmişi ve görevlerden kazanılan puanların cüzdana işlenmesi.
+- **Ödüller:** Ödül kataloğu, puanla ödül alma, kuponlar, rozetler, profil çerçeveleri ve ödül taleplerinin takibi.
+- **Oyun Tasarımı:** Frekans 09: Yankı Protokolü.
+
+**Gerçekleştirdiğim test çalışmaları:**
+
+- KOMBO modülünde etkinlik oluşturma ve etkinlik odasına katılma işlemlerinin test edilmesi ve doğrulanması.
 - Mobil görev listesi, yenileme ve hata sonrası tekrar deneme akışlarının kontrolü.
-- Python ile görev başvurusu, onay, ret ve yetki kontrollerine yönelik API testleri.
+- Projenin önceki Python/FastAPI altyapısında görev başvurusu, onay, ret ve yetki kontrollerine yönelik API testleri.
 - Mobil uygulamanın emülatör üzerinde çalıştırılması ve hata kontrolleri.
 
+**Projenin güncel teknolojileri:**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
 [![Proje deposu](https://img.shields.io/badge/Proje%20deposu-123654?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duyguozkan/bugunnereye)
+[![Görev dağılımım](https://img.shields.io/badge/G%C3%B6rev%20da%C4%9F%C4%B1l%C4%B1m%C4%B1m-087e96?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duyguozkan/bugunnereye/issues/5)
+[![Proje tanıtımı](https://img.shields.io/badge/Proje%20tan%C4%B1t%C4%B1m%C4%B1-123654?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duyguozkan/bugunnereye-tanitim)
 
 ### Sessiz Frekans
 
