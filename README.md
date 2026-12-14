@@ -1,11 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:081322,50:123654,100:087e96&text=Emir%20%C3%96zl%C3%BCt%C4%B1ra%C5%9F&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Programming%20%7C%20Software%20Development&descAlignY=62&descSize=16&animation=fadeIn" alt="Emir Özlütıraş"/>
+<img width="100%" src="./emir-banner.svg" alt="Emir Özlütıraş · Frekans 09"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Bilgisayar+Programc%C4%B1l%C4%B1%C4%9F%C4%B1+%C3%96%C4%9Frencisi;Flutter+%26+Dart;Python+%26+API+Testing;Mobile+Development+%26+Game+Design" alt="İlgi alanlarım"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-101d35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emirozlutiras)
-[![BugünNereye](https://img.shields.io/badge/Bug%C3%BCnNereye-087e96?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duyguozkan/bugunnereye)
+[![BugünNereye](https://img.shields.io/badge/Bug%C3%BCnNereye-087e96?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duyguozkan/bugunnereye-tanitim)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/emir-%C3%B6zl%C3%BCt%C4%B1ra%C5%9F-13a38843a/)
 
 </div>
 
@@ -28,10 +29,10 @@ Ekip olarak geliştirdiğimiz konum tabanlı şehir keşfi, sosyal etkileşim ve
 **Projede sorumluluk alanlarım:**
 
 - **KOMBO:** Ekip kurma, aktif ekipleri listeleme, davet ve katılım istekleri, üyelik ve ekip geçmişi.
-- **KOMBO Görevleri:** Duraklı ekip görevleri, kanıt gönderme ve inceleme, haftalık sıralama ve ekip adım toplamı.
+- **KOMBO Görevleri:** Duraklı ekip görevleri, her durakta kanıt gönderme ve inceleme, haftalık sıralama ve ekip adım toplamı.
 - **HERO X:** İyilik görevlerini listeleme ve kabul etme, fotoğraflı kanıt gönderme, inceleme ve görev takibi.
-- **Keşif Cüzdanı:** Puan bakiyesi, işlem geçmişi ve görevlerden kazanılan puanların cüzdana işlenmesi.
-- **Ödüller:** Ödül kataloğu, puanla ödül alma, kuponlar, rozetler, profil çerçeveleri ve ödül taleplerinin takibi.
+- **Keşif Cüzdanı** — Puan bakiyesi, işlem geçmişi ve HERO X, KOMBO ve adım etkinliklerinden kazanılan puanların cüzdana işlenmesi.
+- **Ödüller** — Katalogdan puanla ödül alma, kuponlar, profil çerçeveleri ve sohbet balonları, HERO X ve KOMBO etkinliklerinde kazanılan rozetler, ödül taleplerinin teslim ve iptal takibi.
 - **Oyun Tasarımı:** Frekans 09: Yankı Protokolü.
 
 **Gerçekleştirdiğim test çalışmaları:**
