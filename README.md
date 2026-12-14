@@ -12,7 +12,11 @@
 
 ## Hakkımda
 
-Bilgisayar Programcılığı 2. sınıf öğrencisiyim. Mobil uygulama geliştirme, yazılım testleri ve oyun tasarımıyla ilgileniyorum. Okul projeleri ve bireysel çalışmalarla yazılım alanında kendimi geliştiriyorum.
+Yozgat Bozok Üniversitesi’nde Bilgisayar Programcılığı ikinci sınıf öğrencisiyim. Flutter ve Dart ile mobil uygulamalar geliştiriyorum. Yazılım testlerinde özellikle bir işlem yarıda kaldığında kullanıcının nasıl devam edebileceğiyle ilgileniyorum.
+
+Beş kişilik ekibimizle geliştirdiğimiz **BugünNereye** uygulamasında KOMBO ekip görevleri, HERO X iyilik görevleri, Keşif Cüzdanı ve ödül sistemlerinden sorumluyum. KOMBO’da etkinlik oluşturmayı ve etkinlik odasına katılmayı test ettim. Görev listesini yenilerken hata oluştuğunda kullanıcının yeniden deneyip deneyemediğini de kontrol ettim.
+
+Oyun tasarımı da ilgi alanlarımdan biri. BugünNereye için **Frekans 09: Yankı Protokolü** oyununu tasarladım.
 
 ## Eğitim
 
