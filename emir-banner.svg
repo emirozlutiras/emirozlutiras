@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="name">
+<title id="name">Emir Özlütıraş · Computer Programming · Software Development</title>
+<defs>
+<linearGradient id="sea" x2="1" y2=".25"><stop stop-color="#071221"/><stop offset=".56" stop-color="#0c304c"/><stop offset="1" stop-color="#076376"/></linearGradient>
+<linearGradient id="light"><stop stop-color="#278dd4"/><stop offset=".56" stop-color="#40e7ec"/><stop offset="1" stop-color="#a4ffe2"/></linearGradient>
+<pattern width="28" height="28" id="grid" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#99f9ff" opacity=".14"/></pattern>
+<clipPath id="shape"><rect width="1200" height="288" rx="22"/></clipPath>
+</defs>
+<style>
+@keyframes breathe{0%,100%{transform:scaleY(.5)}50%{transform:scaleY(1.12)}}
+@keyframes travel{to{transform:translateX(-400px)}}
+@keyframes flash{50%{opacity:.32}}
+#bars path{transform-origin:0 129px;animation:breathe 2.4s ease-in-out infinite}
+#surf{animation:travel 12s linear infinite}.dot{animation:flash 2s infinite}
+@media(prefers-reduced-motion:reduce){#bars path,#surf,.dot{animation:none!important}}
+</style>
+<g clip-path="url(#shape)">
+<rect width="1200" height="288" fill="url(#sea)"/><rect width="1200" height="288" fill="url(#grid)"/>
+<g fill="none" stroke="url(#light)" id="surf"><path stroke-opacity="0.16" stroke-width="1.4" d="M0 225 q100 45 200 0 t200 0 q100 45 200 0 t200 0 q100 45 200 0 t200 0 q100 45 200 0 t200 0 "/>
+<path stroke-opacity="0.2" stroke-width="1.4" d="M0 230 q100 38 200 0 t200 0 q100 38 200 0 t200 0 q100 38 200 0 t200 0 q100 38 200 0 t200 0 "/>
+<path stroke-opacity="0.24" stroke-width="1.4" d="M0 235 q100 31 200 0 t200 0 q100 31 200 0 t200 0 q100 31 200 0 t200 0 q100 31 200 0 t200 0 "/>
+<path stroke-opacity="0.28" stroke-width="1.4" d="M0 240 q100 24 200 0 t200 0 q100 24 200 0 t200 0 q100 24 200 0 t200 0 q100 24 200 0 t200 0 "/>
+<path stroke-opacity="0.32" stroke-width="1.4" d="M0 245 q100 17 200 0 t200 0 q100 17 200 0 t200 0 q100 17 200 0 t200 0 q100 17 200 0 t200 0 "/>
+<path stroke-opacity="0.36" stroke-width="1.4" d="M0 250 q100 10 200 0 t200 0 q100 10 200 0 t200 0 q100 10 200 0 t200 0 q100 10 200 0 t200 0 "/>
+<path stroke-opacity="0.4" stroke-width="1.4" d="M0 255 q100 3 200 0 t200 0 q100 3 200 0 t200 0 q100 3 200 0 t200 0 q100 3 200 0 t200 0 "/>
+<path stroke-opacity="0.44000000000000006" stroke-width="1.4" d="M0 260 q100 -4 200 0 t200 0 q100 -4 200 0 t200 0 q100 -4 200 0 t200 0 q100 -4 200 0 t200 0 "/>
+<path stroke-opacity="0.48" stroke-width="1.4" d="M0 265 q100 -11 200 0 t200 0 q100 -11 200 0 t200 0 q100 -11 200 0 t200 0 q100 -11 200 0 t200 0 "/>
+<path stroke-opacity="0.52" stroke-width="1.4" d="M0 270 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 "/>
+<path stroke-opacity="0.56" stroke-width="1.4" d="M0 275 q100 -25 200 0 t200 0 q100 -25 200 0 t200 0 q100 -25 200 0 t200 0 q100 -25 200 0 t200 0 "/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="69" y="130" font-size="68" font-weight="700" fill="#f5fbff">Emir Özlütıraş</text>
+<text x="72" y="180" font-size="26" fill="#b6e9f6">Computer Programming · Software Development</text>
+<circle cx="854" cy="211" r="4" fill="#66f9d2" class="dot"/><text x="870" y="216" fill="#cdfbf7" font-family="monospace" font-size="15" letter-spacing="4">FREKANS 09</text></g>
+<g stroke-linecap="round" stroke-width="6" id="bars">
+<path stroke="hsl(202,88%,65%)" style="animation-delay:-0.00s" d="M736 125v8"/>
+<path stroke="hsl(201,88%,65.25%)" style="animation-delay:-0.14s" d="M746 124v10"/>
+<path stroke="hsl(200,88%,65.5%)" style="animation-delay:-0.27s" d="M756 121v16"/>
+<path stroke="hsl(199,88%,65.75%)" style="animation-delay:-0.41s" d="M766 119v20"/>
+<path stroke="hsl(198,88%,66%)" style="animation-delay:-0.54s" d="M776 118v22"/>
+<path stroke="hsl(197,88%,66.25%)" style="animation-delay:-0.68s" d="M786 118v22"/>
+<path stroke="hsl(196,88%,66.5%)" style="animation-delay:-0.81s" d="M796 113v32"/>
+<path stroke="hsl(195,88%,66.75%)" style="animation-delay:-0.95s" d="M806 106v46"/>
+<path stroke="hsl(194,88%,67%)" style="animation-delay:-1.08s" d="M816 98v62"/>
+<path stroke="hsl(193,88%,67.25%)" style="animation-delay:-1.22s" d="M826 91v76"/>
+<path stroke="hsl(192,88%,67.5%)" style="animation-delay:-1.35s" d="M836 86v86"/>
+<path stroke="hsl(191,88%,67.75%)" style="animation-delay:-1.49s" d="M846 83v92"/>
+<path stroke="hsl(190,88%,68%)" style="animation-delay:-1.62s" d="M856 84v90"/>
+<path stroke="hsl(189,88%,68.25%)" style="animation-delay:-1.76s" d="M866 88v82"/>
+<path stroke="hsl(188,88%,68.5%)" style="animation-delay:-1.89s" d="M876 96v66"/>
+<path stroke="hsl(187,88%,68.75%)" style="animation-delay:-2.03s" d="M886 99v60"/>
+<path stroke="hsl(186,88%,69%)" style="animation-delay:-2.16s" d="M896 87v84"/>
+<path stroke="hsl(185,88%,69.25%)" style="animation-delay:-2.29s" d="M906 76v106"/>
+<path stroke="hsl(184,88%,69.5%)" style="animation-delay:-2.43s" d="M916 68v122"/>
+<path stroke="hsl(183,88%,69.75%)" style="animation-delay:-2.57s" d="M926 64v130"/>
+<path stroke="hsl(182,88%,70%)" style="animation-delay:-2.70s" d="M936 64v130"/>
+<path stroke="hsl(181,88%,70.25%)" style="animation-delay:-2.83s" d="M946 68v122"/>
+<path stroke="hsl(180,88%,70.5%)" style="animation-delay:-2.97s" d="M956 76v106"/>
+<path stroke="hsl(179,88%,70.75%)" style="animation-delay:-3.11s" d="M966 86v86"/>
+<path stroke="hsl(178,88%,71%)" style="animation-delay:-3.24s" d="M976 98v62"/>
+<path stroke="hsl(177,88%,71.25%)" style="animation-delay:-3.38s" d="M986 100v58"/>
+<path stroke="hsl(176,88%,71.5%)" style="animation-delay:-3.51s" d="M996 93v72"/>
+<path stroke="hsl(175,88%,71.75%)" style="animation-delay:-3.65s" d="M1006 89v80"/>
+<path stroke="hsl(174,88%,72%)" style="animation-delay:-3.78s" d="M1016 88v82"/>
+<path stroke="hsl(173,88%,72.25%)" style="animation-delay:-3.92s" d="M1026 91v76"/>
+<path stroke="hsl(172,88%,72.5%)" style="animation-delay:-4.05s" d="M1036 95v68"/>
+<path stroke="hsl(171,88%,72.75%)" style="animation-delay:-4.19s" d="M1046 102v54"/>
+<path stroke="hsl(170,88%,73%)" style="animation-delay:-4.32s" d="M1056 108v42"/>
+<path stroke="hsl(169,88%,73.25%)" style="animation-delay:-4.46s" d="M1066 115v28"/>
+<path stroke="hsl(168,88%,73.5%)" style="animation-delay:-4.59s" d="M1076 120v18"/>
+<path stroke="hsl(167,88%,73.75%)" style="animation-delay:-4.73s" d="M1086 121v16"/>
+<path stroke="hsl(166,88%,74%)" style="animation-delay:-4.86s" d="M1096 122v14"/>
+<path stroke="hsl(165,88%,74.25%)" style="animation-delay:-5.00s" d="M1106 124v10"/>
+<path stroke="hsl(164,88%,74.5%)" style="animation-delay:-5.13s" d="M1116 125v8"/>
+</g></g></svg>
